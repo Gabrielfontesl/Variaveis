@@ -33,8 +33,21 @@ public class Variaveis {
 
         scanner.close();
 
-        System.out.println("O seu nome é " + nome + ", sua idade é " + idade + ", sua altura é " + altura + ", o seu peso é " + peso + ", o seu email é " + email + ", o seu telefone é " + telefone + ", o seu estado civil é "  + estadoCivil + ", o seu CPF é " +cpf);
+        System.out.println();
+        System.out.println("===== DADOS CADRASTRADOS =====");
+        System.out.println();
 
+        System.out.println("Seu nome é: " + nome);
+        System.out.println("Sua idade é: " + idade + " anos" );
+        System.out.println("Sua altura é: " + altura + " m");
+        System.out.println("Seu peso é: " + peso + " kg");
+        System.out.println("Seu email é: " + email);
+        System.out.println("Seu telefone é: " + telefone);
+        System.out.println("Seu estado civil é: " + estadoCivil);
+        System.out.println("Seu CPF é: " + cpf);
+
+        System.out.println();
+        System.out.println("===============================");
     }
 
 }
